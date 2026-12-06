@@ -31,7 +31,7 @@
   - [x] Projet créé (create-vite, react-ts), dépendances du compilateur installées
   - [x] git init + remote GitHub
   - [x] CLAUDE.md
-  - [ ] React Compiler configuré dans vite.config.ts
+  - [x] React Compiler configuré dans vite.config.ts
   - [ ] Badge « Memo ✨ » vérifié dans les React DevTools
   - [ ] Structure du projet (nettoyage du template, dossiers)
 - [ ] J2 : CRUD de tâches avec `<form action>` + useActionState, validation Zod
